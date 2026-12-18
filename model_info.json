@@ -1,0 +1,24 @@
+{
+ "model": "XGBoost, one model for the whole country (Spatial-National in the paper)",
+ "predicts": "station temperature (°C)",
+ "inputs": "features.json (26, in this order)",
+ "training_rows": 616201,
+ "test_rows": 154051,
+ "test_error_on_held_out_hours": {
+  "MAE": 0.4998,
+  "RMSE": 0.705,
+  "R2": 0.9949,
+  "bias": 0.0022,
+  "n": 154051
+ },
+ "settings": {
+  "learning_rate": 0.0277,
+  "max_depth": 12,
+  "n_estimators": 19875,
+  "subsample": 0.7696,
+  "colsample_bytree": 0.6774,
+  "reg_alpha": 2.5791,
+  "reg_lambda": 1.8402,
+  "min_child_weight": 4
+ }
+}
